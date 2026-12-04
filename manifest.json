@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796424179367",
+    "title": "Sad Lofi Qygx",
+    "artist": "Prettyjohn1",
+    "mood": "zindagi",
+    "scope": "english",
+    "durationSeconds": 23,
+    "fileName": "audio/sad_lofi_qygx_1796424176776.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/sad_lofi_qygx_1796424176776.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T22:42:59.367Z"
+  },
+  {
     "id": "stem_1796422981398",
     "title": "Hrono Slow Motion Bass an",
     "artist": "Rockot",
