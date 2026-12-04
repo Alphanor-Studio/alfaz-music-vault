@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796418545745",
+    "title": "Elegant Piano",
+    "artist": "Atlasaudio",
+    "mood": "tevar",
+    "scope": "global",
+    "durationSeconds": 42,
+    "fileName": "audio/elegant_piano_1796418542390.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/elegant_piano_1796418542390.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:09:05.745Z"
+  },
+  {
     "id": "stem_1796417502734",
     "title": "Gentle Midnight Piano Ambience",
     "artist": "Atlasaudio",
