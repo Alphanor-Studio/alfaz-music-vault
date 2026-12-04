@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796416869447",
+    "title": "Tranquill Night Relaxing guitar",
+    "artist": "Igorlisul",
+    "mood": "zindagi",
+    "scope": "english",
+    "durationSeconds": 40,
+    "fileName": "audio/tranquill_night_relaxing_guitar_1796416866616.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/tranquill_night_relaxing_guitar_1796416866616.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T20:41:09.447Z"
+  },
+  {
     "id": "stem_1796416178658",
     "title": "Beautiful Piano Melody",
     "artist": "Yurasoop · Pixabay",
