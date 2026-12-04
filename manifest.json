@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796425781645",
+    "title": "Traditional Sopilka Flute",
+    "artist": "Vjgalaxy",
+    "mood": "ishq",
+    "scope": "desi",
+    "durationSeconds": 38,
+    "fileName": "audio/traditional_sopilka_flute_1796425778446.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/traditional_sopilka_flute_1796425778446.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T23:09:41.645Z"
+  },
+  {
     "id": "stem_1796425487648",
     "title": "Italian",
     "artist": "Atlasaudio",
