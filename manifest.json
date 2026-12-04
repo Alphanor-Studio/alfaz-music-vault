@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796420279480",
+    "title": "Ishq Jalakar Hi music",
+    "artist": "Infinitencsmusic",
+    "mood": "dard",
+    "scope": "desi",
+    "durationSeconds": 27,
+    "fileName": "audio/ishq_jalakar_hi_music_1796420276952.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/ishq_jalakar_hi_music_1796420276952.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:37:59.480Z"
+  },
+  {
     "id": "stem_1796420079079",
     "title": "Indian classic serenity",
     "artist": "Pixaby",
