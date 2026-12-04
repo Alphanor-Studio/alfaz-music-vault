@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796419659056",
+    "title": "Ez String Violin Cello Lo",
+    "artist": "Farran",
+    "mood": "dard",
+    "scope": "english",
+    "durationSeconds": 32,
+    "fileName": "audio/ez_string_violin_cello_lo_1796419656263.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/ez_string_violin_cello_lo_1796419656263.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:27:39.056Z"
+  },
+  {
     "id": "stem_1796419410501",
     "title": "Guitar Solo Guitar Sad",
     "artist": "Monume",
