@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796418760107",
+    "title": "Tales Love Famliy",
+    "artist": "Folk",
+    "mood": "ishq",
+    "scope": "desi",
+    "durationSeconds": 44,
+    "fileName": "audio/tales_love_famliy_1796418756541.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/tales_love_famliy_1796418756541.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:12:40.107Z"
+  },
+  {
     "id": "stem_1796418545745",
     "title": "Elegant Piano",
     "artist": "Atlasaudio",
