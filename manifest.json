@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796417502734",
+    "title": "Gentle Midnight Piano Ambience",
+    "artist": "Atlasaudio",
+    "mood": "sufi",
+    "scope": "global",
+    "durationSeconds": 44,
+    "fileName": "audio/gentle_midnight_piano_ambience_1796417499612.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/gentle_midnight_piano_ambience_1796417499612.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T20:51:42.734Z"
+  },
+  {
     "id": "stem_1796416869447",
     "title": "Tranquill Night Relaxing guitar",
     "artist": "Igorlisul",
