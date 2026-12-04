@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796422981398",
+    "title": "Hrono Slow Motion Bass an",
+    "artist": "Rockot",
+    "mood": "tevar",
+    "scope": "global",
+    "durationSeconds": 36,
+    "fileName": "audio/hrono_slow_motion_bass_an_1796422978341.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/hrono_slow_motion_bass_an_1796422978341.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T22:23:01.398Z"
+  },
+  {
     "id": "stem_1796422505122",
     "title": "Soft Rain W0km3",
     "artist": "Natureseye",
