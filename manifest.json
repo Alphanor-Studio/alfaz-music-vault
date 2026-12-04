@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796425487648",
+    "title": "Italian",
+    "artist": "Atlasaudio",
+    "mood": "ishq",
+    "scope": "global",
+    "durationSeconds": 45,
+    "fileName": "audio/italian_1796425484428.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/italian_1796425484428.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T23:04:47.648Z"
+  },
+  {
     "id": "stem_1796425263590",
     "title": "Mystic Stotram Lofi Bass",
     "artist": "Kulakovka",
