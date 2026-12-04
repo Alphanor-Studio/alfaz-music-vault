@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796426128250",
+    "title": "Traditional Qawwali music",
+    "artist": "Poorartistt",
+    "mood": "sufi",
+    "scope": "desi",
+    "durationSeconds": 40,
+    "fileName": "audio/traditional_qawwali_music_1796426125202.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/traditional_qawwali_music_1796426125202.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T23:15:28.250Z"
+  },
+  {
     "id": "stem_1796425781645",
     "title": "Traditional Sopilka Flute",
     "artist": "Vjgalaxy",
