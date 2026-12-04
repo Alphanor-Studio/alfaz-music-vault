@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796420978688",
+    "title": "Sunrise indian ambient",
+    "artist": "Pixabay",
+    "mood": "sufi",
+    "scope": "desi",
+    "durationSeconds": 36,
+    "fileName": "audio/sunrise_indian_ambient_1796420975804.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/sunrise_indian_ambient_1796420975804.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:49:38.688Z"
+  },
+  {
     "id": "stem_1796420529211",
     "title": "Sadiyon Ka Faasla Sa",
     "artist": "Rahulsapkal",
