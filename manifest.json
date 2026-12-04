@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796416178658",
+    "title": "Beautiful Piano Melody",
+    "artist": "Yurasoop · Pixabay",
+    "mood": "ishq",
+    "scope": "global",
+    "durationSeconds": 37,
+    "fileName": "audio/beautiful_piano_melody_1796416175368.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/beautiful_piano_melody_1796416175368.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T20:29:38.658Z"
+  },
+  {
     "id": "stem_1794929918774",
     "title": "Kho Gaya Samvedan Indian Classical",
     "artist": "Pixaby",
