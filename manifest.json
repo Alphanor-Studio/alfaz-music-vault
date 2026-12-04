@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796421307047",
+    "title": "Rajasthani Desert folk music",
+    "artist": "Pixabay",
+    "mood": "sufi",
+    "scope": "global",
+    "durationSeconds": 56,
+    "fileName": "audio/rajasthani_desert_folk_music_1796421302820.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/rajasthani_desert_folk_music_1796421302820.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:55:07.047Z"
+  },
+  {
     "id": "stem_1796420978688",
     "title": "Sunrise indian ambient",
     "artist": "Pixabay",
