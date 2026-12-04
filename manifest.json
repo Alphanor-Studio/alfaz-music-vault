@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796419410501",
+    "title": "Guitar Solo Guitar Sad",
+    "artist": "Monume",
+    "mood": "dard",
+    "scope": "english",
+    "durationSeconds": 62,
+    "fileName": "audio/guitar_solo_guitar_sad_1796419407140.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/guitar_solo_guitar_sad_1796419407140.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:23:30.501Z"
+  },
+  {
     "id": "stem_1796418760107",
     "title": "Tales Love Famliy",
     "artist": "Folk",
