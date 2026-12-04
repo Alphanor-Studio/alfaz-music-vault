@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796426563391",
+    "title": "Lanterns at Dargah sufi",
+    "artist": "Poorartistt",
+    "mood": "sufi",
+    "scope": "desi",
+    "durationSeconds": 21,
+    "fileName": "audio/lanterns_at_dargah_sufi_1796426560402.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/lanterns_at_dargah_sufi_1796426560402.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T23:22:43.391Z"
+  },
+  {
     "id": "stem_1796426128250",
     "title": "Traditional Qawwali music",
     "artist": "Poorartistt",
