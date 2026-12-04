@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1796420079079",
+    "title": "Indian classic serenity",
+    "artist": "Pixaby",
+    "mood": "sufi",
+    "scope": "global",
+    "durationSeconds": 42,
+    "fileName": "audio/indian_classic_serenity_1796420076008.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/indian_classic_serenity_1796420076008.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-04T21:34:39.079Z"
+  },
+  {
     "id": "stem_1796419659056",
     "title": "Ez String Violin Cello Lo",
     "artist": "Farran",
