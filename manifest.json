@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797360886412",
+    "title": "Spanish Serenade Sentime",
+    "artist": "Sonican",
+    "mood": "sufi",
+    "scope": "spanish",
+    "durationSeconds": 25,
+    "fileName": "audio/spanish_serenade_sentime_1797360883107.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/spanish_serenade_sentime_1797360883107.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:54:46.412Z"
+  },
+  {
     "id": "stem_1797360804862",
     "title": "Sufi Breeze Light",
     "artist": "Desifreemusic",
