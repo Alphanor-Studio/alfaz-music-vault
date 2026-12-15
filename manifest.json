@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797360989827",
+    "title": "Romantic Bolero Orchestr",
+    "artist": "Juliush",
+    "mood": "ishq",
+    "scope": "spanish",
+    "durationSeconds": 39,
+    "fileName": "audio/romantic_bolero_orchestr_1797360986207.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/romantic_bolero_orchestr_1797360986207.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:56:29.827Z"
+  },
+  {
     "id": "stem_1797360886412",
     "title": "Spanish Serenade Sentime",
     "artist": "Sonican",
