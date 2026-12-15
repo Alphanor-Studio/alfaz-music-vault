@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797361196242",
+    "title": "Contigo Mp",
+    "artist": "Lunarboommusic",
+    "mood": "zindagi",
+    "scope": "spanish",
+    "durationSeconds": 35,
+    "fileName": "audio/contigo_mp_1797361192629.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/contigo_mp_1797361192629.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:59:56.242Z"
+  },
+  {
     "id": "stem_1797361086580",
     "title": "Garage Spanish Guitar",
     "artist": "Sound",
