@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797361291078",
+    "title": "Spanish Acoustic Gui",
+    "artist": "Tremoxbeatz",
+    "mood": "zindagi",
+    "scope": "spanish",
+    "durationSeconds": 22,
+    "fileName": "audio/spanish_acoustic_gui_1797361288079.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/spanish_acoustic_gui_1797361288079.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T19:01:31.078Z"
+  },
+  {
     "id": "stem_1797361196242",
     "title": "Contigo Mp",
     "artist": "Lunarboommusic",
