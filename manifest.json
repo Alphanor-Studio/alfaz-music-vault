@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797359907368",
+    "title": "Morgan Sad Piano Emotional",
+    "artist": "Alex",
+    "mood": "dard",
+    "scope": "english,spanish",
+    "durationSeconds": 26,
+    "fileName": "audio/morgan_sad_piano_emotional_1797359898361.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/morgan_sad_piano_emotional_1797359898361.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:38:27.368Z"
+  },
+  {
     "id": "stem_1797317989634",
     "title": "Love Inspring Zl",
     "artist": "Vibemode",
