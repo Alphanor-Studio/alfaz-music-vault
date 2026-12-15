@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797317823356",
+    "title": "Fall in Love Best Arabic",
+    "artist": "Trtasfiq",
+    "mood": "ishq",
+    "scope": "arabic",
+    "durationSeconds": 27,
+    "fileName": "audio/fall_in_love_best_arabic_1797317820189.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/fall_in_love_best_arabic_1797317820189.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T06:57:03.356Z"
+  },
+  {
     "id": "stem_1797317437826",
     "title": "Broken Love Best Arabic",
     "artist": "Trtasfiq",
