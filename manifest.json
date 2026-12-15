@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797317437826",
+    "title": "Broken Love Best Arabic",
+    "artist": "Trtasfiq",
+    "mood": "dard",
+    "scope": "arabic",
+    "durationSeconds": 25,
+    "fileName": "audio/broken_love_best_arabic_1797317434401.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/broken_love_best_arabic_1797317434401.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T06:50:37.826Z"
+  },
+  {
     "id": "stem_1797316939654",
     "title": "Arabian Romantic Night",
     "artist": "Trtasfiq",
