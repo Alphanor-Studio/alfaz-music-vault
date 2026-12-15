@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797361365929",
+    "title": "Fast Paced Flamenco Gu",
+    "artist": "Nickpanek",
+    "mood": "tevar",
+    "scope": "spanish",
+    "durationSeconds": 27,
+    "fileName": "audio/fast_paced_flamenco_gu_1797361362561.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/fast_paced_flamenco_gu_1797361362561.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T19:02:45.929Z"
+  },
+  {
     "id": "stem_1797361291078",
     "title": "Spanish Acoustic Gui",
     "artist": "Tremoxbeatz",
