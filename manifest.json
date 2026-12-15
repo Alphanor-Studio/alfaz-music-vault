@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797361497695",
+    "title": "Memoria bold music south american",
+    "artist": "Iul4an",
+    "mood": "tevar",
+    "scope": "spanish",
+    "durationSeconds": 18,
+    "fileName": "audio/memoria_bold_music_south_america_1797361495028.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/memoria_bold_music_south_america_1797361495028.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T19:04:57.695Z"
+  },
+  {
     "id": "stem_1797361365929",
     "title": "Fast Paced Flamenco Gu",
     "artist": "Nickpanek",
