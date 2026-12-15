@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797360053354",
+    "title": "Best Arabic Instrumenta",
+    "artist": "Trtasfiq",
+    "mood": "sufi",
+    "scope": "arabic",
+    "durationSeconds": 27,
+    "fileName": "audio/best_arabic_instrumenta_1797360048506.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/best_arabic_instrumenta_1797360048506.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:40:53.354Z"
+  },
+  {
     "id": "stem_1797359907368",
     "title": "Morgan Sad Piano Emotional",
     "artist": "Alex",
