@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797317989634",
+    "title": "Love Inspring Zl",
+    "artist": "Vibemode",
+    "mood": "ishq",
+    "scope": "english",
+    "durationSeconds": 19,
+    "fileName": "audio/love_inspring_zl_1797317986951.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/love_inspring_zl_1797317986951.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T06:59:49.634Z"
+  },
+  {
     "id": "stem_1797317823356",
     "title": "Fall in Love Best Arabic",
     "artist": "Trtasfiq",
