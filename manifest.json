@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797361086580",
+    "title": "Garage Spanish Guitar",
+    "artist": "Sound",
+    "mood": "sufi",
+    "scope": "spanish",
+    "durationSeconds": 26,
+    "fileName": "audio/garage_spanish_guitar_1797361083331.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/garage_spanish_guitar_1797361083331.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:58:06.580Z"
+  },
+  {
     "id": "stem_1797360989827",
     "title": "Romantic Bolero Orchestr",
     "artist": "Juliush",
