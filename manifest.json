@@ -1,5 +1,17 @@
 [
   {
+    "id": "stem_1797360804862",
+    "title": "Sufi Breeze Light",
+    "artist": "Desifreemusic",
+    "mood": "sufi",
+    "scope": "arabic",
+    "durationSeconds": 31,
+    "fileName": "audio/sufi_breeze_light_1797360801808.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Alphanor-Studio/alfaz-music-vault@main/audio/sufi_breeze_light_1797360801808.mp3",
+    "isActive": true,
+    "createdAt": "2026-12-15T18:53:24.862Z"
+  },
+  {
     "id": "stem_1797360235017",
     "title": "Edroff Whirling Silence Im",
     "artist": "Emand",
